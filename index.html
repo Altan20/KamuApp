@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamu İş</title>
+<meta name="description" content="Kamu İş — Kamuya açık kaynaklarda yayımlanan iş ilanlarını reklamsız ve üyeliksiz listeleyen mobil uygulama.">
+<style>
+  body {
+    font: 17px/1.6 system-ui, sans-serif;
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background: #F7EFE4;
+    color: #2B1F16;
+  }
+  h1, h2, h3 {
+    line-height: 1.25;
+  }
+  a {
+    color: #6F4423;
+  }
+  .notice {
+    border-left: 3px solid #6F4423;
+    padding: 0.25rem 0 0.25rem 1rem;
+    margin: 1.25rem 0;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #EFE4D4;
+    border: 1px solid #DECBB4;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .card:hover,
+  .card:focus-visible {
+    border-color: #6F4423;
+    background: #EADBC7;
+    outline: none;
+  }
+  .card h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.15rem;
+    color: #6F4423;
+  }
+  .card p {
+    margin: 0;
+    font-size: 0.95rem;
+  }
+  ul {
+    padding-left: 1.25rem;
+  }
+  li {
+    margin-bottom: 0.45rem;
+  }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #DECBB4;
+    font-size: 0.9rem;
+    color: #5C4636;
+  }
+  footer nav {
+    margin-bottom: 0.5rem;
+  }
+  footer nav a {
+    margin-right: 1rem;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Kamu İş</h1>
+  <p>Kamuya açık kaynaklarda yayımlanan iş ilanlarını tek yerde derleyen, üyeliksiz ve reklamsız mobil uygulama.</p>
+</header>
+
+<div class="notice">
+  <strong>Önemli not:</strong> Kamu İş resmî bir kurum uygulaması değildir ve hiçbir kamu kurumunu temsil etmez. Başvurular uygulama üzerinden yapılmaz; ilanlar doğrudan kendi kaynak sitelerine yönlendirilir.
+</div>
+
+<main>
+  <section class="cards" aria-label="Sayfalar">
+    <a class="card" href="destek.html">
+      <h2>Destek ve Sık Sorulanlar</h2>
+      <p>Sorun bildirimi, öneriler, hatalı ilan bildirme ve sık sorulan soruların yanıtları.</p>
+    </a>
+    <a class="card" href="gizlilik.html">
+      <h2>Gizlilik Politikası</h2>
+      <p>Cihazınızda saklanan bilgiler, veri işleme esasları, bildirimler ve KVKK kapsamındaki haklarınız.</p>
+    </a>
+  </section>
+
+  <section>
+    <h2>Öne çıkan özellikler</h2>
+    <ul>
+      <li><strong>Üyeliksiz kullanım:</strong> Ad, e-posta, telefon veya T.C. kimlik numarası istenmez.</li>
+      <li><strong>Cihazda kalan tercihler:</strong> Şehir, öğrenim durumu, KPSS puanı ve ilgi alanları yalnızca kendi cihazınızda saklanır; istediğiniz zaman tek dokunuşla silebilirsiniz.</li>
+      <li><strong>Doğrudan kaynağa erişim:</strong> "Başvur" düğmesi ilanın yayımlandığı resmî sayfayı tarayıcınızda açar; uygulama üzerinden ücret talep edilmez.</li>
+      <li><strong>Reklamsız ve izlemesiz:</strong> Reklam, kullanım analizi veya izleme aracı içermez.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>İletişim</h2>
+    <p>Sorun, öneri, hatalı ilan bildirimi veya gizlilik talepleriniz için bize ulaşabilirsiniz: <strong>[İLETİŞİM E-POSTASI]</strong></p>
+  </section>
+</main>
+
+<footer>
+  <nav aria-label="Alt menü">
+    <a href="destek.html">Destek</a>
+    <a href="gizlilik.html">Gizlilik Politikası</a>
+  </nav>
+  <p>Kamu İş · [AD SOYAD / ŞİRKET]</p>
+</footer>
+</body>
+</html>
